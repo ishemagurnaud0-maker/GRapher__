@@ -164,7 +164,7 @@ This project is ideal for:
 
 Physics students studying AC circuits
 
-Understanding the relationship between charge and current
+Understanding the relationship between charge and currents
 
 Visualizing phase difference between charge and current
 
